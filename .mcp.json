@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "biznamechecker": {
+      "type": "http",
+      "url": "https://biznamechecker.com/mcp/claude"
+    }
+  }
+}

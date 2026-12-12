@@ -1,0 +1,15 @@
+{
+  "name": "biznamechecker",
+  "description": "The BizNameChecker plugin for Claude Code: the hosted MCP server for business name checks.",
+  "owner": {
+    "name": "onesixbrands",
+    "url": "https://biznamechecker.com"
+  },
+  "plugins": [
+    {
+      "name": "biznamechecker",
+      "source": "./",
+      "description": "Hosted MCP server for business name checks: state LLC registers (50 US states and DC), federal trademarks, domains and social handles, dated and sourced. Results are checks, not reservations or legal clearance."
+    }
+  ]
+}

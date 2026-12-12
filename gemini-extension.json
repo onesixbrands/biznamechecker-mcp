@@ -1,0 +1,11 @@
+{
+  "name": "biznamechecker-mcp",
+  "version": "1.5.0",
+  "description": "Hosted MCP server for business name checks: state LLC registers (50 US states and DC), federal trademarks, domains and social handles, dated and sourced. Results are checks, not reservations or legal clearance.",
+  "mcpServers": {
+    "biznamechecker": {
+      "type": "http",
+      "url": "https://biznamechecker.com/mcp/gemini"
+    }
+  }
+}
