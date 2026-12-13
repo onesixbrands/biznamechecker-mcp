@@ -17,6 +17,7 @@ This repository holds install instructions only. The server runs at biznamecheck
 - `check_social_handles`: whether social handles are available or taken.
 - `get_state_naming_rules`: a state's LLC naming rules.
 - `get_trademark`: one federal trademark record by serial number.
+- `compare_business_names`: 2 to 10 candidate names screened and ranked from bulk records, with a reason for each.
 
 Results are checks, not reservations or legal clearance. A trademark result is a conflict screen, not legal advice. Unknown never reads as Available.
 
@@ -140,7 +141,7 @@ Add a remote MCP server using Streamable HTTP at `https://biznamechecker.com/mcp
 
 ## Links
 
-Answers on plain `/mcp`, `/mcp/claude` and `/mcp/cursor` can include disclosed affiliate links. Answers on `/mcp/chatgpt` and `/mcp/gemini` carry none.
+Answers on plain `/mcp`, `/mcp/claude`, `/mcp/cursor` and `/mcp/gemini-cli` (the Gemini CLI extension) can include disclosed affiliate links. Answers on `/mcp/chatgpt` and `/mcp/gemini` carry none.
 
 - Privacy: https://biznamechecker.com/privacy
 - Terms: https://biznamechecker.com/terms
